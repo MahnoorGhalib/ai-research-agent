@@ -1,0 +1,27 @@
+[
+  {
+    "title": "DEMO: What is retrieval-augmented generation?",
+    "url": "https://demo.local/rag-basics",
+    "text": "Retrieval-augmented generation (RAG) combines a search step with a language model. Before answering, the system retrieves passages from a document collection that are relevant to the question. The retrieved passages are added to the prompt so the model can base its answer on them. This lets a model use information that was not in its training data, such as private company documents. RAG systems usually split documents into chunks and store vector embeddings of each chunk in a vector database."
+  },
+  {
+    "title": "DEMO: Benefits of RAG for enterprise assistants",
+    "url": "https://demo.local/rag-benefits",
+    "text": "A key benefit of RAG is that answers can include citations to the retrieved passages. Citations let users check where an answer came from. Updating a RAG system's knowledge only requires re-indexing documents, not retraining the model. This makes RAG cheaper to keep current than fine-tuning for many knowledge-heavy use cases."
+  },
+  {
+    "title": "DEMO: Common failure modes in RAG pipelines",
+    "url": "https://demo.local/rag-failures",
+    "text": "RAG answers are only as good as the retrieved passages. If retrieval returns irrelevant chunks, the model may produce a confident but wrong answer. Chunk size matters: chunks that are too small lose context, while chunks that are too large add noise. Models can still hallucinate details that are not in the retrieved text, so outputs should be checked against sources."
+  },
+  {
+    "title": "DEMO: Evaluating RAG systems",
+    "url": "https://demo.local/rag-evaluation",
+    "text": "RAG systems are commonly evaluated on two parts: retrieval quality and answer quality. Retrieval quality asks whether the right passages were found. Answer quality includes faithfulness, meaning whether the answer is supported by the retrieved passages. Teams often build a small test set of questions with known answers to track quality over time."
+  },
+  {
+    "title": "DEMO: Open problems in RAG",
+    "url": "https://demo.local/rag-open-problems",
+    "text": "Open questions in RAG include how to handle questions that need information from many documents at once. Another open problem is how to keep answers correct when source documents disagree with each other. Long-context models raise the question of when retrieval is still needed."
+  }
+]
